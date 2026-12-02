@@ -1,0 +1,35 @@
+name: app_factory_auth
+description: >
+  UI-free authentication foundation for Flutter apps — unified AuthGateway,
+  Supabase/Google/Apple auth clients, single-flight guest bootstrap, HTTP stream
+  timeouts, concurrency operation queue, account deletion reconciliation, and test fakes.
+version: 0.1.0
+repository: https://github.com/Ad-Quanta/app_factory_auth
+issue_tracker: https://github.com/Ad-Quanta/app_factory_auth/issues
+topics:
+  - authentication
+  - supabase
+  - google-sign-in
+  - sign-in-with-apple
+  - flutter
+
+environment:
+  sdk: ^3.11.5
+  flutter: ">=3.41.0"
+
+dependencies:
+  app_factory_logging: ^0.2.0
+  crypto: ^3.0.6
+  flutter:
+    sdk: flutter
+  google_sign_in: ^7.2.0
+  http: ^1.2.0
+  sign_in_with_apple: ">=7.0.1 <9.0.0"
+  supabase_flutter: ^2.17.2
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
